@@ -1,10 +1,5 @@
 {
   "executed": {
-    "cronjobs-dashboard-self-check|2026-11-29T03:45:00.000Z": {
-      "status": "success",
-      "claimed_at": "2026-11-29T03:59:25.747Z",
-      "finished_at": "2026-11-29T03:59:25.747Z"
-    },
     "cronjobs-dashboard-self-check|2026-11-29T13:00:00.000Z": {
       "status": "success",
       "claimed_at": "2026-11-29T13:12:00.464Z",
@@ -76,9 +71,9 @@
       "finished_at": "2026-12-05T23:59:37.599Z"
     },
     "cronjobs-dashboard-self-check|2026-12-06T07:00:00.000Z": {
-      "status": "running",
+      "status": "success",
       "claimed_at": "2026-12-06T07:14:00.653Z",
-      "finished_at": null
+      "finished_at": "2026-12-06T07:14:00.653Z"
     }
   }
 }
