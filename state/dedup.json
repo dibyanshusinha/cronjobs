@@ -79,6 +79,11 @@
       "status": "success",
       "claimed_at": "2026-12-09T01:26:40.840Z",
       "finished_at": "2026-12-09T01:26:40.840Z"
+    },
+    "cronjobs-dashboard-self-check|2026-12-09T13:15:00.000Z": {
+      "status": "running",
+      "claimed_at": "2026-12-09T13:25:23.319Z",
+      "finished_at": null
     }
   }
 }
