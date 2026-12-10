@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-10T04:25:42.652Z",
+  "generated_at": "2026-12-10T20:01:09.835Z",
   "heartbeat": {
-    "last_run_utc": "2026-12-10T04:25:42.652Z",
+    "last_run_utc": "2026-12-10T20:01:09.835Z",
     "status": "ok",
-    "detail": "1 executed, 59 skipped"
+    "detail": "1 executed, 62 skipped"
   },
   "jobs": [
     {
@@ -24,16 +24,16 @@
         "backoff_multiplier": 2,
         "max_backoff_seconds": 21600
       },
-      "last_evaluated_utc": "2026-12-10T04:25:44.808Z",
+      "last_evaluated_utc": "2026-12-10T20:01:11.976Z",
       "last_status": "success",
       "last_trigger": "scheduled",
       "consecutive_failures": 0,
-      "next_due_utc": "2026-12-10T04:30:00.000Z",
+      "next_due_utc": "2026-12-10T20:15:00.000Z",
       "open_issue": null,
       "recent_history": [
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-09T16:00:00.000Z",
+          "scheduled_time": "2026-12-10T07:45:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -45,7 +45,7 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-09T16:15:00.000Z",
+          "scheduled_time": "2026-12-10T08:00:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -57,7 +57,7 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-09T16:30:00.000Z",
+          "scheduled_time": "2026-12-10T08:15:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -69,7 +69,7 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-09T16:45:00.000Z",
+          "scheduled_time": "2026-12-10T08:30:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -81,7 +81,7 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-09T17:00:00.000Z",
+          "scheduled_time": "2026-12-10T08:45:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -93,7 +93,7 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-09T17:15:00.000Z",
+          "scheduled_time": "2026-12-10T09:00:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -105,7 +105,7 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-09T17:30:00.000Z",
+          "scheduled_time": "2026-12-10T09:15:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -117,7 +117,7 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-09T17:45:00.000Z",
+          "scheduled_time": "2026-12-10T09:30:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -129,7 +129,7 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-09T18:00:00.000Z",
+          "scheduled_time": "2026-12-10T09:45:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -141,7 +141,7 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-09T18:15:00.000Z",
+          "scheduled_time": "2026-12-10T10:00:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -153,7 +153,7 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-09T18:30:00.000Z",
+          "scheduled_time": "2026-12-10T10:15:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -165,7 +165,7 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-09T18:45:00.000Z",
+          "scheduled_time": "2026-12-10T10:30:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -177,7 +177,7 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-09T19:00:00.000Z",
+          "scheduled_time": "2026-12-10T10:45:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -189,7 +189,7 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-09T19:15:00.000Z",
+          "scheduled_time": "2026-12-10T11:00:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -201,7 +201,7 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-09T19:30:00.000Z",
+          "scheduled_time": "2026-12-10T11:15:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -213,7 +213,7 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-09T19:45:00.000Z",
+          "scheduled_time": "2026-12-10T11:30:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -225,7 +225,7 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-09T20:00:00.000Z",
+          "scheduled_time": "2026-12-10T11:45:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -237,7 +237,7 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-09T20:15:00.000Z",
+          "scheduled_time": "2026-12-10T12:00:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -249,7 +249,7 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-09T20:30:00.000Z",
+          "scheduled_time": "2026-12-10T12:15:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -261,7 +261,7 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-09T20:45:00.000Z",
+          "scheduled_time": "2026-12-10T12:30:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -273,7 +273,7 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-09T21:00:00.000Z",
+          "scheduled_time": "2026-12-10T12:45:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -285,7 +285,7 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-09T21:15:00.000Z",
+          "scheduled_time": "2026-12-10T13:00:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -297,7 +297,7 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-09T21:30:00.000Z",
+          "scheduled_time": "2026-12-10T13:15:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -309,7 +309,7 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-09T21:45:00.000Z",
+          "scheduled_time": "2026-12-10T13:30:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -321,7 +321,7 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-09T22:00:00.000Z",
+          "scheduled_time": "2026-12-10T13:45:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -333,7 +333,7 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-09T22:15:00.000Z",
+          "scheduled_time": "2026-12-10T14:00:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -345,7 +345,7 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-09T22:30:00.000Z",
+          "scheduled_time": "2026-12-10T14:15:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -357,7 +357,7 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-09T22:45:00.000Z",
+          "scheduled_time": "2026-12-10T14:30:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -369,7 +369,7 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-09T23:00:00.000Z",
+          "scheduled_time": "2026-12-10T14:45:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -381,7 +381,7 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-09T23:15:00.000Z",
+          "scheduled_time": "2026-12-10T15:00:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -393,7 +393,7 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-09T23:30:00.000Z",
+          "scheduled_time": "2026-12-10T15:15:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -405,7 +405,7 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-09T23:45:00.000Z",
+          "scheduled_time": "2026-12-10T15:30:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -417,7 +417,7 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-10T00:00:00.000Z",
+          "scheduled_time": "2026-12-10T15:45:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -429,7 +429,7 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-10T00:15:00.000Z",
+          "scheduled_time": "2026-12-10T16:00:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -441,7 +441,7 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-10T00:30:00.000Z",
+          "scheduled_time": "2026-12-10T16:15:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -453,7 +453,7 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-10T00:45:00.000Z",
+          "scheduled_time": "2026-12-10T16:30:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -465,7 +465,7 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-10T01:00:00.000Z",
+          "scheduled_time": "2026-12-10T16:45:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -477,7 +477,7 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-10T01:15:00.000Z",
+          "scheduled_time": "2026-12-10T17:00:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -489,7 +489,7 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-10T01:30:00.000Z",
+          "scheduled_time": "2026-12-10T17:15:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -501,7 +501,7 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-10T01:45:00.000Z",
+          "scheduled_time": "2026-12-10T17:30:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -513,7 +513,7 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-10T02:00:00.000Z",
+          "scheduled_time": "2026-12-10T17:45:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -525,7 +525,7 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-10T02:15:00.000Z",
+          "scheduled_time": "2026-12-10T18:00:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -537,7 +537,7 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-10T02:30:00.000Z",
+          "scheduled_time": "2026-12-10T18:15:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -549,7 +549,7 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-10T02:45:00.000Z",
+          "scheduled_time": "2026-12-10T18:30:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -561,7 +561,7 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-10T03:00:00.000Z",
+          "scheduled_time": "2026-12-10T18:45:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -573,7 +573,7 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-10T03:15:00.000Z",
+          "scheduled_time": "2026-12-10T19:00:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -585,7 +585,7 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-10T03:30:00.000Z",
+          "scheduled_time": "2026-12-10T19:15:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -597,7 +597,7 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-10T03:45:00.000Z",
+          "scheduled_time": "2026-12-10T19:30:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -609,7 +609,7 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-10T04:00:00.000Z",
+          "scheduled_time": "2026-12-10T19:45:00.000Z",
           "status": "skipped",
           "started_at": null,
           "finished_at": null,
@@ -621,15 +621,15 @@
         },
         {
           "job_id": "cronjobs-dashboard-self-check",
-          "scheduled_time": "2026-12-10T04:15:00.000Z",
+          "scheduled_time": "2026-12-10T20:00:00.000Z",
           "status": "success",
-          "started_at": "2026-12-10T04:25:44.616Z",
-          "finished_at": "2026-12-10T04:25:44.808Z",
-          "duration_ms": 192,
+          "started_at": "2026-12-10T20:01:11.805Z",
+          "finished_at": "2026-12-10T20:01:11.976Z",
+          "duration_ms": 171,
           "attempts": 1,
           "detail": "HTTP 200",
           "trigger": "scheduled",
-          "run_url": "https://github.com/dibyanshusinha/cronjobs/actions/runs/48471832318"
+          "run_url": "https://github.com/dibyanshusinha/cronjobs/actions/runs/48634918669"
         }
       ]
     },
@@ -704,7 +704,7 @@
       "last_status": "failed",
       "last_trigger": "scheduled",
       "consecutive_failures": 1,
-      "next_due_utc": "2026-12-10T04:30:00.000Z",
+      "next_due_utc": "2026-12-10T20:15:00.000Z",
       "open_issue": 1,
       "recent_history": [
         {
@@ -1110,6 +1110,6 @@
     "executions_24h": 1,
     "success_rate_24h": 100,
     "failures_24h": 0,
-    "avg_duration_ms_24h": 192
+    "avg_duration_ms_24h": 171
   }
 }
