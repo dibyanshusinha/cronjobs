@@ -17,8 +17,8 @@
     "auto_disabled": false,
     "auto_disabled_at_utc": null,
     "auto_disabled_reason": null,
-    "last_run_utc": "2026-12-19T02:34:00.104Z",
+    "last_run_utc": "2026-12-19T08:30:59.426Z",
     "last_trigger": "scheduled",
-    "last_evaluated_utc": "2026-12-19T02:33:58.437Z"
+    "last_evaluated_utc": "2026-12-19T08:30:57.172Z"
   }
 }
