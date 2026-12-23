@@ -26411,6 +26411,18 @@
       "detail": "skipped by misfire policy (a more recent occurrence ran instead)",
       "trigger": "scheduled",
       "run_url": null
+    },
+    {
+      "job_id": "cronjobs-dashboard-self-check",
+      "scheduled_time": "2026-12-23T22:15:00.000Z",
+      "status": "success",
+      "started_at": "2026-12-23T22:18:09.894Z",
+      "finished_at": "2026-12-23T22:18:10.097Z",
+      "duration_ms": 203,
+      "attempts": 1,
+      "detail": "HTTP 200",
+      "trigger": "scheduled",
+      "run_url": "https://github.com/dibyanshusinha/cronjobs/actions/runs/51451451899"
     }
   ]
 }
